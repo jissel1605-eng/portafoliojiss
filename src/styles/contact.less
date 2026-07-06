@@ -1,0 +1,34 @@
+@import "variables.less";
+
+.contact {
+  padding: 5rem 3rem;
+  background: @color-bg;
+  text-align: center;
+  color: @color-text;
+
+  h2 {
+    color: @color-primary;
+    margin-bottom: 1rem;
+  }
+
+  p {
+    color: @color-muted;
+    margin-bottom: 2rem;
+  }
+
+  &__links {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+
+    a {
+      color: @color-accent;
+      text-decoration: none;
+      font-weight: bold;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+}

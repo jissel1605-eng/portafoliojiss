@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Portafolio</title>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar__logo">Astrid Jissel</div>
+    <button class="navbar__toggle" id="navToggle" aria-label="Abrir menú">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="navbar__links" id="navLinks">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#habilidades">Habilidades</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero" id="inicio">
+    <img class="hero__avatar" src="https://picsum.photos/seed/perfil/300/300" alt="Foto de perfil" />
+    <h1 class="hero__title">Hola, soy <span>Astrid Jissel</span></h1>
+    <p class="hero__subtitle">Estudiante de Ingeniería en Ciencias de la Computación, apasionada por el desarrollo web y el análisis de datos.</p>
+    <div class="hero__cta">
+      <a href="#proyectos" class="btn-primary">Ver Proyectos</a>
+      <a href="#contacto" class="btn-secondary">Contáctame</a>
+    </div>
+  </section>
+
+  <section class="about" id="sobre-mi">
+    <div class="about__image">
+      <img src="https://picsum.photos/seed/trabajo/600/400" alt="Sobre mí" />
+    </div>
+    <div class="about__content">
+      <h2>Sobre mí</h2>
+      <p>Soy estudiante de Ingeniería en Ciencias de la Computación en UNICAH. Me interesa el desarrollo web, las bases de datos y el análisis de información. Disfruto aprender nuevas tecnologías y aplicar buenas prácticas de diseño y arquitectura en cada proyecto.</p>
+    </div>
+  </section>
+
+  <section class="projects" id="proyectos">
+    <h2>Mis Proyectos</h2>
+    <div class="projects__grid">
+      <div class="projects__card">
+        <img src="https://picsum.photos/seed/proyecto1/400/250" alt="Proyecto 1" />
+        <div class="projects__card-body">
+          <h3>Proyecto 1</h3>
+          <p>Breve descripción del proyecto, tecnologías usadas y su propósito principal.</p>
+        </div>
+      </div>
+      <div class="projects__card">
+        <img src="https://picsum.photos/seed/proyecto2/400/250" alt="Proyecto 2" />
+        <div class="projects__card-body">
+          <h3>Proyecto 2</h3>
+          <p>Breve descripción del proyecto, tecnologías usadas y su propósito principal.</p>
+        </div>
+      </div>
+      <div class="projects__card">
+        <img src="https://picsum.photos/seed/proyecto3/400/250" alt="Proyecto 3" />
+        <div class="projects__card-body">
+          <h3>Proyecto 3</h3>
+          <p>Breve descripción del proyecto, tecnologías usadas y su propósito principal.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills" id="habilidades">
+    <h2>Habilidades</h2>
+    <div class="skills__list">
+      <span class="skills__item">HTML</span>
+      <span class="skills__item">CSS / LESS</span>
+      <span class="skills__item">JavaScript</span>
+      <span class="skills__item">Vite</span>
+      <span class="skills__item">MySQL</span>
+      <span class="skills__item">Power BI</span>
+      <span class="skills__item">Git / GitHub</span>
+    </div>
+  </section>
+
+  <section class="contact" id="contacto">
+    <h2>Contacto</h2>
+    <p>¿Quieres trabajar conmigo o tienes alguna pregunta? Escríbeme.</p>
+    <div class="contact__links">
+      <a href="mail:jissel@ejemplo.com">Email</a>
+      <a href="https://github.com" target="_blank">GitHub</a>
+      <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 Astrid Jissel. Todos los derechos reservados.</p>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

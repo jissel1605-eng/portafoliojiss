@@ -1,0 +1,31 @@
+@import "variables.less";
+
+.skills {
+  padding: 5rem 3rem;
+  background: @color-bg-light;
+  text-align: center;
+  color: @color-text;
+
+  h2 {
+    color: @color-primary;
+    margin-bottom: 2.5rem;
+  }
+
+  &__list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  &__item {
+    background: @color-bg;
+    color: @color-accent;
+    padding: 0.6rem 1.2rem;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    border: 1px solid @color-accent;
+  }
+}
